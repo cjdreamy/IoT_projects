@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+  <title id="title">Arduino Uno built-in LED reference</title>
+  <desc id="desc">The built-in LED on an Arduino Uno is controlled by LED_BUILTIN, usually digital pin 13. No external wiring is needed.</desc>
+  <rect width="720" height="300" rx="18" fill="#f5f7fa"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#172b4d">LED Blinker — no external wiring</text>
+  <rect x="90" y="82" width="540" height="165" rx="16" fill="#168c72" stroke="#0b5d4c" stroke-width="4"/>
+  <text x="360" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="white">Arduino Uno</text>
+  <rect x="458" y="149" width="94" height="48" rx="8" fill="#e6f4ea" stroke="#0b5d4c" stroke-width="2"/>
+  <circle cx="482" cy="173" r="10" fill="#ffd54f" stroke="#795548" stroke-width="2"/>
+  <text x="510" y="178" font-family="Arial,sans-serif" font-size="14" fill="#172b4d">L / pin 13</text>
+  <text x="360" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#334155">On most Uno boards, LED_BUILTIN maps to digital pin 13.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-labelledby="title desc">
+  <title id="title">HC-SR04 ultrasonic sensor to Arduino Uno wiring</title>
+  <desc id="desc">Connect HC-SR04 VCC to 5V, GND to GND, TRIG to digital pin 9, and ECHO to digital pin 10.</desc>
+  <rect width="860" height="420" rx="18" fill="#f5f7fa"/>
+  <text x="430" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#172b4d">HC-SR04 — Arduino Uno connections</text>
+  <rect x="55" y="95" width="300" height="255" rx="16" fill="#fff" stroke="#334155" stroke-width="3"/>
+  <text x="205" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#172b4d">Arduino Uno</text>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#172b4d"><text x="90" y="195">5V</text><text x="90" y="240">GND</text><text x="90" y="285">D9</text><text x="90" y="325">D10</text></g>
+  <rect x="505" y="95" width="300" height="255" rx="16" fill="#e6f4ea" stroke="#334155" stroke-width="3"/>
+  <text x="655" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#172b4d">HC-SR04</text>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#172b4d"><text x="710" y="195">VCC</text><text x="710" y="240">GND</text><text x="710" y="285">TRIG</text><text x="710" y="325">ECHO</text></g>
+  <g fill="none" stroke-width="4"><path d="M150 190 C300 160 500 160 690 190" stroke="#dc2626"/><path d="M150 235 C320 255 510 255 690 235" stroke="#2563eb"/><path d="M150 280 C320 270 510 270 690 280" stroke="#16a34a"/><path d="M150 320 C320 335 510 335 690 320" stroke="#7c3aed"/></g>
+  <text x="430" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#334155">For a 5 V Uno. Check sensor voltage compatibility for other boards.</text>
+</svg>

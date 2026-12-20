@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+  <title id="title">16 by 2 LCD to Arduino Uno wiring</title>
+  <desc id="desc">Parallel LCD connections: RS to D12, enable to D11, LCD D4 through D7 to Arduino D5 through D2, power and ground, and a potentiometer for contrast.</desc>
+  <rect width="900" height="510" rx="18" fill="#f5f7fa"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#172b4d">LCD 16×2 — Arduino Uno connections</text>
+  <rect x="45" y="80" width="360" height="350" rx="14" fill="#fff" stroke="#334155" stroke-width="3"/>
+  <text x="225" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#172b4d">Arduino Uno</text>
+  <rect x="495" y="80" width="360" height="350" rx="14" fill="#d9f0e5" stroke="#334155" stroke-width="3"/>
+  <text x="675" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#172b4d">16×2 LCD (HD44780)</text>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#172b4d">
+    <text x="75" y="155">5V</text><text x="75" y="185">GND</text>
+    <text x="75" y="235">D12</text><text x="75" y="265">D11</text><text x="75" y="295">D5</text><text x="75" y="325">D4</text><text x="75" y="355">D3</text><text x="75" y="385">D2</text>
+    <text x="525" y="155">VDD (2)</text><text x="525" y="185">VSS (1), RW (5)</text><text x="525" y="235">RS (4)</text><text x="525" y="265">E (6)</text><text x="525" y="295">D4 (11)</text><text x="525" y="325">D5 (12)</text><text x="525" y="355">D6 (13)</text><text x="525" y="385">D7 (14)</text>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M125 150 C300 130 450 130 520 150" stroke="#dc2626"/><path d="M125 180 C300 200 450 200 520 180" stroke="#2563eb"/>
+    <path d="M125 230 C300 215 450 215 520 230" stroke="#7c3aed"/><path d="M125 260 C300 250 450 250 520 260" stroke="#ea580c"/>
+    <path d="M125 290 C300 280 450 280 520 290" stroke="#0891b2"/><path d="M125 320 C300 315 450 315 520 320" stroke="#16a34a"/>
+    <path d="M125 350 C300 350 450 350 520 350" stroke="#be123c"/><path d="M125 380 C300 395 450 395 520 380" stroke="#9333ea"/>
+  </g>
+  <rect x="337" y="447" width="226" height="42" rx="8" fill="#fff" stroke="#64748b"/>
+  <text x="450" y="474" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#172b4d">10 kΩ pot: outer pins to 5V/GND; center to VO (3)</text>
+</svg>
