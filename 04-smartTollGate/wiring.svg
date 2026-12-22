@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500">
+  <rect width="760" height="500" fill="#f8fafc"/>
+  <rect x="40" y="90" width="270" height="300" rx="16" fill="#0f8aa0" stroke="#083b44" stroke-width="4"/>
+  <text x="175" y="125" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="white">Arduino Uno</text>
+
+  <g font-family="sans-serif" font-size="16" fill="#111827">
+    <text x="65" y="170">D2  Red LED</text>
+    <text x="65" y="205">D3  Yellow LED</text>
+    <text x="65" y="240">D4  Green LED</text>
+    <text x="65" y="275">D5  Buzzer</text>
+    <text x="65" y="310">D6  Servo signal</text>
+    <text x="65" y="345">D9  HC-SR04 TRIG</text>
+    <text x="65" y="380">D10 HC-SR04 ECHO</text>
+  </g>
+
+  <rect x="420" y="70" width="260" height="95" rx="10" fill="#2563eb" stroke="#1e3a8a" stroke-width="3"/>
+  <text x="550" y="108" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="white">16×2 I2C LCD</text>
+  <text x="550" y="140" text-anchor="middle" font-family="sans-serif" font-size="15" fill="white">VCC  GND  SDA=A4  SCL=A5</text>
+
+  <rect x="420" y="210" width="260" height="105" rx="10" fill="#7c3aed" stroke="#4c1d95" stroke-width="3"/>
+  <text x="550" y="250" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="white">HC-SR04</text>
+  <text x="550" y="282" text-anchor="middle" font-family="sans-serif" font-size="15" fill="white">VCC  GND  TRIG=D9  ECHO=D10</text>
+
+  <rect x="420" y="360" width="260" height="82" rx="10" fill="#ea580c" stroke="#9a3412" stroke-width="3"/>
+  <text x="550" y="395" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="white">Servo + Buzzer</text>
+  <text x="550" y="425" text-anchor="middle" font-family="sans-serif" font-size="15" fill="white">Servo=D6  Buzzer=D5</text>
+
+  <g stroke="#334155" stroke-width="3" fill="none">
+    <path d="M310 120 H420"/><path d="M310 170 H420"/><path d="M310 220 H420"/><path d="M310 275 H420"/><path d="M310 310 H420"/><path d="M310 345 H420"/><path d="M310 380 H420"/>
+  </g>
+  <text x="365" y="32" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#475569">Signal lines are schematic only; connect all grounds together.</text>
+</svg>
